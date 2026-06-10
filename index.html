@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interactive Dashboard | DecodeLabs Project 3</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Interactive Dashboard</h1>
+
+    <p id="greeting"></p>
+
+    <!-- NAME SECTION -->
+    <div class="card">
+        <h2>Enter Your Name</h2>
+        <input type="text" id="username" placeholder="Enter your name">
+        <button onclick="showName()">Submit</button>
+        <p id="displayName"></p>
+    </div>
+
+    <!-- QUOTE SECTION -->
+    <div class="card">
+        <h2>Motivational Quote</h2>
+        <p id="quote">Click button to get inspiration</p>
+        <button onclick="generateQuote()">Change Quote</button>
+    </div>
+
+    <!-- VISITOR COUNTER -->
+    <div class="card">
+        <h2>Visitor Counter</h2>
+        <h3 id="counter">0</h3>
+    </div>
+
+    <!-- BACKGROUND + THEME -->
+    <div class="card buttons">
+        <button onclick="changeColor()">Change Background</button>
+        <button onclick="toggleTheme()">🌙 Dark Mode</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+ *{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#0f172a,#1e293b);
+color:white;
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:30px;
+transition:0.5s;
+}
+
+.container{
+width:100%;
+max-width:900px;
+text-align:center;
+}
+
+h1{
+font-size:3rem;
+margin-bottom:20px;
+}
+
+#greeting{
+font-size:1.2rem;
+margin-bottom:25px;
+color:#38bdf8;
+}
+
+.card{
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(10px);
+padding:25px;
+border-radius:20px;
+margin:20px 0;
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+input{
+width:80%;
+padding:12px;
+border:none;
+border-radius:10px;
+margin:10px 0;
+font-size:16px;
+}
+
+button{
+padding:12px 25px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+font-size:16px;
+margin:10px;
+background:#38bdf8;
+color:white;
+transition:0.3s;
+}
+
+button:hover{
+transform:translateY(-3px);
+}
+
+#quote{
+font-size:20px;
+margin:20px 0;
+color:#facc15;
+}
+
+#counter{
+font-size:50px;
+color:#22c55e;
+}
+
+/* Light Mode */
+.light-mode{
+background:linear-gradient(135deg,#f8fafc,#e2e8f0);
+color:#111827;
+}
+
+.light-mode .card{
+background:white;
+color:black;
+}
